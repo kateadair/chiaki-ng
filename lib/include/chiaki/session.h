@@ -59,7 +59,9 @@ typedef enum {
 	CHIAKI_VIDEO_RESOLUTION_PRESET_360p = 1,
 	CHIAKI_VIDEO_RESOLUTION_PRESET_540p = 2,
 	CHIAKI_VIDEO_RESOLUTION_PRESET_720p = 3,
-	CHIAKI_VIDEO_RESOLUTION_PRESET_1080p = 4
+	CHIAKI_VIDEO_RESOLUTION_PRESET_1080p = 4,
+	// Experimental PS5-only request. Remote Play is documented by Sony as up to 1080p.
+	CHIAKI_VIDEO_RESOLUTION_PRESET_2160p = 5
 } ChiakiVideoResolutionPreset;
 
 typedef enum {
