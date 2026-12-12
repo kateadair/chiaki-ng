@@ -114,6 +114,12 @@ CHIAKI_EXPORT void chiaki_connect_video_profile_preset(ChiakiConnectVideoProfile
 			profile->height = 1080;
 			profile->bitrate = 15000;
 			break;
+		case CHIAKI_VIDEO_RESOLUTION_PRESET_2160p:
+			// Experimental only: no public Sony Remote Play specification confirms 4K.
+			profile->width = 3840;
+			profile->height = 2160;
+			profile->bitrate = 50000;
+			break;
 		default:
 			profile->width = 0;
 			profile->height = 0;
